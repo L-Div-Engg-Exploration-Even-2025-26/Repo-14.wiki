@@ -36,3 +36,20 @@
 ||PORTABILITY|-10|Because of the large size it maybe be difficult to move it.|
 ||USE OF STANDARD|-6|It might not be as reliable as Design 3.|
 ||COST|0|Since it is not remote control but the size is large, it may be as Design 3.|
+# SELECTED DESIGN
+
+![DESIGN 4](https://github.com/user-attachments/assets/ee1ef012-8b71-4c64-ad0d-bba727f8aa93)
+
+# PRODUCT ARCHITECTURE
+## FUNCTION CLUSTURING
+
+<img width="1920" height="1080" alt="Screenshot (100)" src="https://github.com/user-attachments/assets/d5c63c84-c42c-49cb-94bb-849ef0f3985f" />
+
+# SUB-SYSTEM LIST
+|SL NO.|SUBSYSTEM|
+|------|---------|
+|1|CLEANING UNIT|
+|2|WORKING UNIT|
+|3|INDICATION UNIT|
+|4|CONTROL UNIT|
+|5|ADAPTABILITY|
